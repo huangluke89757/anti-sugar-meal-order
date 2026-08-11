@@ -1,0 +1,4 @@
+interface:
+  display_name: "抗糖饮食图片分析"
+  short_description: "识别餐饮图片，生成控糖进食顺序、隐形主食与烹饪风险提示"
+  default_prompt: "使用 $anti-sugar-meal-order 分析这张餐饮图片，按控糖顺序列出食物并提示隐形升糖风险。"

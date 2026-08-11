@@ -1,0 +1,9 @@
+{
+  "name": "anti-sugar-meal-order",
+  "display_name": "抗糖饮食图片分析",
+  "version": "1.0.0",
+  "description": "识别餐饮图片并生成控糖进食顺序、隐形主食与烹饪风险提示。",
+  "license": "MIT",
+  "entrypoint": "SKILL.md",
+  "language": "zh-CN"
+}
